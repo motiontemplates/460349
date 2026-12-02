@@ -3,7 +3,7 @@
 多张照片组成主视觉，从局部照片拉远揭示完整马赛克，适合集体回忆与拼图揭幕。
 
 模板与完整下载: https://motiongit.com/@prism-studio/visual-art-b-mosaic
-版本: 2.6.6
+版本: 2.6.7
 Demo 已公开，下载开放状态以官网为准。
 
 ## 技术资料

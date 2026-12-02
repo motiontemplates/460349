@@ -3,7 +3,7 @@
 Reveal a photo mosaic by pulling back from individual pictures to the complete image.
 
 Template & full download: https://motiongit.com/@prism-studio/visual-art-b-mosaic
-Version: 2.6.6
+Version: 2.6.7
 Demo available. Check the official page for current download availability.
 
 ## Technical reference
